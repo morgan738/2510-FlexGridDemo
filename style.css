@@ -1,0 +1,58 @@
+.flexContainer {
+  display: flex;
+  flex-wrap: wrap;
+  /* justify-content: space-around; */
+}
+
+.flexItem {
+  border: solid 1px black;
+  margin: 1rem;
+  padding: 2rem;
+  flex-grow: 1;
+}
+
+/* .largerForm {
+  flex-grow: 2;
+} */
+
+#carBrandsList > li:nth-child(odd) {
+  background-color: cadetblue;
+}
+#carBrandsList > li:nth-child(even) {
+  background-color: rebeccapurple;
+}
+nav {
+  border: 2px solid black;
+  background-color: gold;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.gridContainer {
+  display: grid;
+  border: 1px rgb(181, 143, 143) solid;
+  /* grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: 3fr 3fr 3fr; */
+  grid-template: 3fr 3fr 3fr / repeat(10, 1fr);
+}
+
+.gridItem {
+  border: 1px dotted red;
+}
+
+.gridContainer > .mergedCell {
+  grid-column: 1/ -1;
+  grid-row: 1 / span 2;
+}
+
+table {
+  width: 250px;
+  height: 250px;
+}
+
+@media (width < 600px) {
+  body {
+    background-color: blue;
+  }
+}
